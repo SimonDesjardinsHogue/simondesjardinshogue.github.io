@@ -28,7 +28,7 @@
         .container {
             text-align: center;
             padding: 20px;
-            max-width: 800px;
+            max-width: 1200px;
             width: 100%;
             animation: fadeIn 1s ease-in;
         }
@@ -85,10 +85,27 @@
 
         .links-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 1.5rem;
             margin: 2rem 0;
-            max-width: 1000px;
+            max-width: 1200px;
+        }
+
+        @media (max-width: 1024px) {
+            .links-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
         }
 
         .link-card {
@@ -168,11 +185,25 @@
             font-size: 1.5rem;
         }
 
-        @media (max-width: 600px) {
-            .contact-links {
-                flex-direction: column;
-                gap: 1rem;
-            }
+        .github-contributions {
+            background: rgba(0, 212, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .github-contributions h3 {
+            color: #00d4ff;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .github-contributions img {
+            width: 100%;
+            max-width: 100%;
+            border-radius: 8px;
+            aspect-ratio: 64 / 9;
         }
     </style>
 </head>
@@ -185,6 +216,11 @@
         <div class="description">
             <p>Découvrez mes différents projets dans le domaine de la cybersécurité,
             de la protection de la vie privée et des outils de sécurité en ligne.</p>
+        </div>
+
+        <div class="github-contributions">
+            <h3><span aria-hidden="true">📊</span> Contributions GitHub - 12 derniers mois</h3>
+            <img src="https://ghchart.rshah.org/00d4ff/SimonDesjardinsHogue" alt="Graphique des contributions GitHub de Simon Desjardins Hogue" referrerpolicy="no-referrer" decoding="async" loading="lazy" width="721" height="110">
         </div>
 
         <div class="links-grid">

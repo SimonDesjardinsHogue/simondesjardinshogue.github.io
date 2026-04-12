@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="3;url=https://www.simondesjardinshogue.me/">
-    <meta name="description" content="Simon Desjardins Hogue - Spécialiste en Cybersécurité">
-    <meta name="keywords" content="cybersécurité, sécurité informatique, penetration testing, sécurité réseau">
-    <title>Simon Desjardins Hogue - Cybersécurité</title>
+    <meta name="description" content="Simon Desjardins Hogue - Liens vers mes projets et sites web">
+    <meta name="keywords" content="cybersécurité, vie privée, outils de sécurité, Simon Desjardins Hogue">
+    <title>Simon Desjardins Hogue - Mes Projets</title>
     <style>
         * {
             margin: 0;
@@ -82,69 +81,57 @@
             color: #b8c5d6;
         }
 
-        .redirect-notice {
-            background: rgba(0, 212, 255, 0.1);
-            border: 1px solid #00d4ff;
-            border-radius: 8px;
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+            max-width: 1000px;
+        }
+
+        .link-card {
+            background: rgba(0, 212, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 12px;
             padding: 1.5rem;
-            margin-top: 2rem;
-            font-size: 1rem;
-        }
-
-        .redirect-notice a {
-            color: #00ff88;
             text-decoration: none;
-            font-weight: bold;
-            transition: color 0.3s;
+            color: inherit;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
         }
 
-        .redirect-notice a:hover {
-            color: #00d4ff;
+        .link-card:hover {
+            background: rgba(0, 212, 255, 0.1);
+            border-color: #00d4ff;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.2);
         }
 
-        .redirect-notice p:last-child {
-            margin-top: 1rem;
+        .link-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
         }
 
-        .loading {
-            display: inline-block;
-            margin-left: 0.5rem;
-        }
-
-        .loading::after {
-            content: '';
-            animation: dots 1.5s steps(4, end) infinite;
-        }
-
-        @keyframes dots {
-            0%, 20% {
-                content: '';
-            }
-            40% {
-                content: '.';
-            }
-            60% {
-                content: '..';
-            }
-            80%, 100% {
-                content: '...';
-            }
-        }
-
-        .security-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(0, 255, 136, 0.1);
-            border: 1px solid #00ff88;
-            border-radius: 20px;
-            padding: 0.5rem 1rem;
-            margin: 1rem 0;
-            font-size: 0.9rem;
-        }
-
-        .shield-icon {
+        .link-title {
             font-size: 1.2rem;
+            font-weight: bold;
+            color: #00d4ff;
+            margin-bottom: 0.5rem;
+        }
+
+        .link-description {
+            font-size: 0.95rem;
+            color: #b8c5d6;
+            line-height: 1.6;
+        }
+
+        .link-url {
+            font-size: 0.85rem;
+            color: #00ff88;
+            margin-top: auto;
+            opacity: 0.8;
         }
 
         .contact-links {
@@ -191,16 +178,69 @@
     <div class="container">
         <div class="logo">🛡️</div>
         <h1>Simon Desjardins Hogue</h1>
-        <h2>Spécialiste en Cybersécurité</h2>
-        
-        <div class="security-badge">
-            <span class="shield-icon">🔒</span>
-            <span>Sécurité | Protection | Confiance</span>
-        </div>
+        <h2>Mes Projets et Sites Web</h2>
 
         <div class="description">
-            <p>Expert en sécurité informatique, spécialisé dans la protection des systèmes, 
-            l'analyse des vulnérabilités et la défense contre les cybermenaces.</p>
+            <p>Découvrez mes différents projets dans le domaine de la cybersécurité,
+            de la protection de la vie privée et des outils de sécurité en ligne.</p>
+        </div>
+
+        <div class="links-grid">
+            <a href="https://www.simondesjardinshogue.me/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">👤</div>
+                <div class="link-title">Portfolio Personnel</div>
+                <div class="link-description">Mon site web personnel où vous pouvez en savoir plus sur mon parcours professionnel en cybersécurité et mes compétences.</div>
+                <div class="link-url">simondesjardinshogue.me</div>
+            </a>
+
+            <a href="https://viepriveemondroit.com/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">🔐</div>
+                <div class="link-title">Vie Privée Mon Droit</div>
+                <div class="link-description">Ressources et informations sur la protection de la vie privée et vos droits numériques au Québec et au Canada.</div>
+                <div class="link-url">viepriveemondroit.com</div>
+            </a>
+
+            <a href="https://privacytool.ai/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">🤖</div>
+                <div class="link-title">Privacy Tool AI</div>
+                <div class="link-description">Outil intelligent pour analyser et améliorer la confidentialité de vos données et services en ligne.</div>
+                <div class="link-url">privacytool.ai</div>
+            </a>
+
+            <a href="https://looksfake.ai/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">🔍</div>
+                <div class="link-title">Looks Fake AI</div>
+                <div class="link-description">Détecteur de contenu généré par intelligence artificielle pour identifier les images et textes synthétiques.</div>
+                <div class="link-url">looksfake.ai</div>
+            </a>
+
+            <a href="https://fingerprint.tools/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">🖐️</div>
+                <div class="link-title">Fingerprint Tools</div>
+                <div class="link-description">Analysez l'empreinte numérique de votre navigateur et découvrez quelles informations vous révélez en ligne.</div>
+                <div class="link-url">fingerprint.tools</div>
+            </a>
+
+            <a href="https://passwords.tools/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">🔑</div>
+                <div class="link-title">Passwords Tools</div>
+                <div class="link-description">Outils de gestion et de génération de mots de passe sécurisés pour protéger vos comptes en ligne.</div>
+                <div class="link-url">passwords.tools</div>
+            </a>
+
+            <a href="https://isitascam.tools/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">⚠️</div>
+                <div class="link-title">Is It A Scam?</div>
+                <div class="link-description">Vérifiez la légitimité d'un site web ou d'une offre pour éviter les arnaques et le phishing en ligne.</div>
+                <div class="link-url">isitascam.tools</div>
+            </a>
+
+            <a href="https://conformitepme.ca/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">📋</div>
+                <div class="link-title">Conformité PME</div>
+                <div class="link-description">Solutions de conformité en matière de protection des données et de cybersécurité pour les petites et moyennes entreprises.</div>
+                <div class="link-url">conformitepme.ca</div>
+            </a>
         </div>
 
         <div class="contact-links">
@@ -212,12 +252,6 @@
                 <span class="contact-icon">✉️</span>
                 <span>Email</span>
             </a>
-        </div>
-
-        <div class="redirect-notice">
-            <p>🔄 Redirection automatique vers le site principal<span class="loading"></span></p>
-            <p>Si vous n'êtes pas redirigé automatiquement, 
-            <a href="https://www.simondesjardinshogue.me/">cliquez ici</a>.</p>
         </div>
     </div>
 </body>

@@ -203,7 +203,19 @@
             width: 100%;
             max-width: 100%;
             border-radius: 8px;
-            aspect-ratio: 64 / 9;
+        }
+
+        .github-stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 700px) {
+            .github-stats-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -220,7 +232,11 @@
 
         <div class="github-contributions">
             <h3><span aria-hidden="true">📊</span> Contributions GitHub - 12 derniers mois</h3>
-            <img src="https://ghchart.rshah.org/00d4ff/SimonDesjardinsHogue" alt="Graphique des contributions GitHub de Simon Desjardins Hogue" referrerpolicy="no-referrer" decoding="async" loading="lazy" width="721" height="110">
+            <div class="github-stats-grid">
+                <img src="https://github-readme-stats.vercel.app/api?username=SimonDesjardinsHogue&show_icons=true&bg_color=0d1117&title_color=00d4ff&text_color=b8c5d6&icon_color=00ff88&border_color=30363d&hide_border=false" alt="Statistiques GitHub de Simon Desjardins Hogue" decoding="async" loading="lazy">
+                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SimonDesjardinsHogue&layout=compact&bg_color=0d1117&title_color=00d4ff&text_color=b8c5d6&border_color=30363d&hide_border=false" alt="Langages les plus utilisés par Simon Desjardins Hogue" decoding="async" loading="lazy">
+            </div>
+            <img src="https://github-readme-activity-graph.vercel.app/graph?username=SimonDesjardinsHogue&bg_color=0d1117&color=00d4ff&line=00d4ff&point=00ff88&area=true&area_color=00d4ff&hide_border=false&border_color=30363d" alt="Graphique d'activité GitHub de Simon Desjardins Hogue" decoding="async" loading="lazy">
         </div>
 
         <div class="links-grid">
@@ -278,6 +294,13 @@
                 <div class="link-title">Conformité PME</div>
                 <div class="link-description">Solutions de conformité en matière de protection des données et de cybersécurité pour les petites et moyennes entreprises.</div>
                 <div class="link-url">conformitepme.ca</div>
+            </a>
+
+            <a href="https://conformitepme.ca/loi25/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">⚖️</div>
+                <div class="link-title">Loi 25 – Guide de conformité</div>
+                <div class="link-description">Guide pratique pour comprendre et respecter la Loi 25 sur la protection des renseignements personnels au Québec.</div>
+                <div class="link-url">conformitepme.ca/loi25</div>
             </a>
         </div>
 

@@ -203,7 +203,19 @@
             width: 100%;
             max-width: 100%;
             border-radius: 8px;
-            aspect-ratio: 64 / 9;
+        }
+
+        .github-stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 700px) {
+            .github-stats-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -278,6 +290,13 @@
                 <div class="link-title">Conformité PME</div>
                 <div class="link-description">Solutions de conformité en matière de protection des données et de cybersécurité pour les petites et moyennes entreprises.</div>
                 <div class="link-url">conformitepme.ca</div>
+            </a>
+
+            <a href="https://conformitepme.ca/loi25/" target="_blank" rel="noopener noreferrer" class="link-card">
+                <div class="link-icon">⚖️</div>
+                <div class="link-title">Loi 25 – Guide de conformité</div>
+                <div class="link-description">Guide pratique pour comprendre et respecter la Loi 25 sur la protection des renseignements personnels au Québec.</div>
+                <div class="link-url">conformitepme.ca/loi25</div>
             </a>
         </div>
 
